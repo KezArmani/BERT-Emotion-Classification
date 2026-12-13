@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "model": "bert-base-uncased",
+  "max_length": 128,
+  "batch_size": 8,
+  "frozen_epochs": 2,
+  "fine_tune_epochs": 3,
+  "head_lr": 0.001,
+  "encoder_lr": 2e-05,
+  "train_limit": null,
+  "labels": [
+    "sadness",
+    "joy",
+    "love",
+    "anger",
+    "fear",
+    "surprise"
+  ]
+}

@@ -1,0 +1,10 @@
+torch
+transformers
+datasets
+matplotlib
+scikit-learn
+pandas
+numpy
+tqdm
+ipython
+jupyterlab
